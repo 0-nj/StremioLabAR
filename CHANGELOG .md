@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.0.9 (2026-11-15)
+
+Changes
+
+- Shortened Arabic comments and compacted local stream expressions for both Debrid and No Debrid configurations.
+- Simplified repeated filter calculations and removed a redundant merge while preserving source priority, thresholds, and stream protection.
+
 ## 1.0.8 (2026-11-01)
 
 New
