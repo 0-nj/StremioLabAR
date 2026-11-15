@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.0.10 (2026-11-15)
+
+Changes
+
+- Added overrides to skip seven synced heading and note entries that return no streams. This brings the synced expression count to 49,912 characters with the current upstream lists.
+
 ## 1.0.9 (2026-11-15)
 
 Changes

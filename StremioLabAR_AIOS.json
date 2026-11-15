@@ -5,7 +5,7 @@
     "description": "‏يجمع القالب إعدادات البحث والتصفية والترتيب في خطوات مبسطة، مع خيارات تناسب الخدمات والإضافات التي تستخدمها.‏\n\n‏المميزات:‏\n‏• استعمال روابط فيدهن وتامتارو.‏\n‏• أكثر من خيار للإضافات وتنسيق عرض النتائج.‏\n‏• شرح وإعداد مبسط باللغة العربية.‏\n‏• إعطاء الأولوية في التصفية للمصادر التي تحتوي على صوت أو ترجمة عربية عند توفرها.‏\n‏• خيارات لترتيب النتائج حسب الجودة أو الدقة أو الترجمة.‏\n‏• دعم الديبرد واليوزنت والتورنت والروابط المباشرة.‏\n‏• خيارات للتحكم في سرعة البحث وعدد النتائج.‏\n‏• مصادر بديلة عند تعطل خدمة الديبرد، حسب إعداداتك.‏",
     "source": "external",
     "author": "wixct",
-    "version": "1.0.9",
+    "version": "1.0.10",
     "category": "AIO",
     "tags": [
       "debrid",
@@ -542,6 +542,36 @@
     "syncedRankedRegexUrls": [
       "https://raw.githubusercontent.com/Vidhin05/Releases-Regex/main/English/regexes.json",
       "https://git.tamtaro.de/for-nour-Regex.json"
+    ],
+    "selOverrides": [
+      {
+        "expression": "/*#𝚅𝚒𝚍𝚑𝚒𝚗'𝚜 𝙴𝚗𝚐𝚕𝚒𝚜𝚑 𝚁𝚊𝚗𝚔𝚎𝚍 𝚂𝚝𝚛𝚎𝚊𝚖 𝙴𝚡𝚙𝚛𝚎𝚜𝚜𝚒𝚘𝚗𝚜 (𝚜𝚢𝚗𝚌𝚎𝚍)*/ []",
+        "disabled": true
+      },
+      {
+        "expression": "/*ESE v2.1.18 [git.tamtaro.de]*/[]",
+        "disabled": true
+      },
+      {
+        "expression": "/*ISE v2.2.7 * [git.tamtaro.de]*/[]",
+        "disabled": true
+      },
+      {
+        "expression": "/*PSE v2.0.1 [git.tamtaro.de]*/[]",
+        "disabled": true
+      },
+      {
+        "expression": "/*For Use w/ \"Stream Expressions\" inside Sort Order*/ []",
+        "disabled": true
+      },
+      {
+        "expression": "/*SeaDex → Stream Expressions → Resolution → Quality → Stream Type (asc).*/ []",
+        "disabled": true
+      },
+      {
+        "expression": "/*#𝚂𝚞𝚋 𝙻𝚎𝚟𝚎𝚕𝚜 & Misc 𝚟1.0.0 [𝚐𝚒𝚝.𝚝𝚊𝚖𝚝𝚊𝚛𝚘.𝚍𝚎]*/ []",
+        "disabled": true
+      }
     ],
     "syncedPreferredStreamExpressionUrls": [
       "https://git.tamtaro.de/PSE.json"
