@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.0.11 (2026-11-29)
+
+Fixes
+
+- Excluded P2P stream types in Debrid/Usenet mode. When the TorBox health check reported TorBox as down or degraded, the fallback removed TorBox, so TorBox-only setups could show torrent (P2P) results. The fallback now returns only HdHub and PenguPlay results in that case.
+
 ## 1.0.10 (2026-11-15)
 
 Changes
