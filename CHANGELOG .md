@@ -1,5 +1,15 @@
 # Changelog
 
+## 1.0.12 (2026-12-08)
+
+Changes
+
+- Updated the English and Arabic formatters to the current Formatters versions: the audio language is shown only when it is known, and subtitles show their language.
+
+Fixes
+
+- Removed `stream.aiSub`, which is not valid formatter syntax and caused the template to be rejected.
+
 ## 1.0.11 (2026-11-29)
 
 Fixes
