@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.0.13 (2026-12-08)
+
+Fixes
+
+- Fixed the audio-language line in the Arabic formatter. It was nested 6 levels deep, past the formatter limit of 5, so in some cases it showed raw formatter code instead of the language name or flag. A check that was always true is removed, which brings it back to 5 levels without changing what is shown.
+
 ## 1.0.12 (2026-12-08)
 
 Changes
