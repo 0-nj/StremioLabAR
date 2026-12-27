@@ -216,7 +216,7 @@
         "__if": "services.easynews or services.nzbdav or services.altmount or services.stremio_nntp or services.stremthru_newz or services.aiostreams",
         "id": "protectNZBatlas",
         "name": "حماية نتائج اندكسر اطلس من التصفية",
-        "description": "اختر نعم لتمرير أول نتيجتين من اندكسر اطلس، أو لا لترك التصفية المعتادة دون إضافة شرط. ملاحظة: سمّ الاندكسر باسم NZB Atlas (أو NZBatlas) بالضبط حتى تتم مطابقة نتائجه.",
+        "description": "اختر نعم لتمرير أول نتيجتين من اندكسر اطلس، أو لا لترك التصفية المعتادة دون إضافة شرط. ملاحظة: سمّ الاندكسر باسم NZB Atlas بالضبط حتى تتم مطابقة نتائجه.",
         "type": "select",
         "required": false,
         "default": "yes",
@@ -664,7 +664,7 @@
         },
         {
           "__if": "services.easynews and inputs.protectNZBatlas == yes or services.nzbdav and inputs.protectNZBatlas == yes or services.altmount and inputs.protectNZBatlas == yes or services.stremio_nntp and inputs.protectNZBatlas == yes or services.stremthru_newz and inputs.protectNZBatlas == yes or services.aiostreams and inputs.protectNZBatlas == yes",
-          "expression": "/*حماية أول نتيجتين من NZBatlas*/ slice(passthrough(addon(streams,'NZB Atlas','NZBatlas'),'title','excluded','dedup','language','limit'),0,2)",
+          "expression": "/*حماية أول نتيجتين من NZB Atlas*/ slice(passthrough(addon(streams,'NZB Atlas','NZBatlas'),'title','excluded','dedup','language','limit'),0,2)",
           "enabled": true
         }
       ]
