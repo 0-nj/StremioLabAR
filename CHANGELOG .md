@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.0.15 (2026-12-27)
+
+Changes
+
+- Updated the override for the synced Tamtaro ESE heading to v2.1.19, so the empty heading is skipped again.
+
 ## 1.0.14 (2026-12-27)
 
 Fixes
