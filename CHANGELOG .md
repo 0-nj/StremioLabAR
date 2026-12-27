@@ -1,5 +1,22 @@
 # Changelog
 
+## 1.0.16 (2026-12-27)
+
+New
+
+- Added TorrentsDB and Cauldron to the P2P and HTTP addon preset, with P2P enabled.
+- Added Cauldron, TorrentsDB and TheRARBG to the Debrid/Usenet addon preset.
+- Added an English audio fallback when no original, dual, multi, dubbed or unknown audio exists.
+- Added Arabic subtitle flags to the Tamtaro formatter.
+
+Changes
+
+- Ordered the P2P and HTTP addons as STorz, Meteor, Comet, TorrentsDB, Cauldron, HdHub, Sootio, PenguPlay.
+- Removed Knaben and The Pirate Bay from the Debrid/Usenet addon preset.
+- Turned off addon catalogs for the Debrid/Usenet torrent addons.
+- Updated indexer names in the formatters, show Easynews results as EN, and match NZB Atlas under both spellings.
+- Updated the fast-search completion checks for the new addon list.
+
 ## 1.0.15 (2026-12-27)
 
 Changes
