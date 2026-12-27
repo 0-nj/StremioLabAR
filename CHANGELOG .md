@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.0.14 (2026-12-27)
+
+Fixes
+
+- Fixed the results-per-resolution setting. The synced Tamtaro list includes its own engine fixed at 3, which ran in addition to the template's engine, so setting 0 or a number above 3 did not work as described. The synced engine and the duplicate library protection rule are now turned off with overrides. This also lowers the synced expression count to 39,387 characters with the current upstream lists.
+- Updated the Tamtaro formatter so SeaDex labels no longer appear twice.
+
 ## 1.0.13 (2026-12-08)
 
 Fixes
